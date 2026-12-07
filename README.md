@@ -14,15 +14,18 @@ In Antigravity, ask “Check my Cheso credits” to connect for the first time. 
 
 ## What you can do
 
-- Create presentations, images, posters, videos, research reports, and web pages from prompts or reference files.
+- Create PowerPoint presentations (PPT) from a prompt or reference files, then export them as `.pptx`.
+- Research a topic, organize findings from multiple sources, and generate a report with citations.
+- Create images, posters, videos, and web pages from prompts or reference files.
 - Check task progress, answer follow-up questions, and open finished deliverables in Cheso.
-- Translate documents or export results in supported formats, including PowerPoint for presentations.
+- Translate documents or export deliverables in other supported formats.
 
 Creating and exporting deliverables may use Cheso credits or export quota.
 
 ## Example prompts
 
-- Create a three-slide presentation about the water cycle and export it as a PowerPoint file.
+- Create a three-slide PowerPoint presentation about the water cycle and export it as a `.pptx` file.
+- Research how cities reduce urban heat and create a short report with citations and links to the sources.
 - Design a poster for a community book club.
 - Make a short illustrated video showing a seed sprouting.
 
