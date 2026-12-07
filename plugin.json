@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "cheso",
+  "displayName": "Cheso",
+  "version": "1.0.0",
+  "description": "Turn your ideas, files, and research into presentations, images, posters, and videos with Cheso. Keep editing and share your work in Cheso.",
+  "author": {
+    "name": "Cheso",
+    "url": "https://cheso.ai"
+  },
+  "logo": "assets/icon-180.png",
+  "homepage": "https://cheso.ai",
+  "repository": "https://github.com/cheso-ai-platform/cheso-antigravity-plugin",
+  "keywords": [
+    "presentations",
+    "images",
+    "posters",
+    "video",
+    "research"
+  ],
+  "suggestedPrompts": [
+    "Create a three-slide presentation about the water cycle and export it as a PowerPoint file.",
+    "Design a poster for a community book club.",
+    "Make a short illustrated video showing a seed sprouting."
+  ]
+}
