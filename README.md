@@ -10,7 +10,7 @@ Install the plugin from this repository with the Antigravity CLI.
 agy plugin install https://github.com/cheso-ai-platform/cheso-antigravity-plugin
 ```
 
-In Antigravity, ask “Check my Cheso credits” to connect for the first time. Sign in to Cheso in your browser and approve the connection when prompted. If your authorization expires, reconnect Cheso in Antigravity.
+In Antigravity, ask “Show my recent Cheso projects” to connect for the first time. When prompted, sign in to Cheso in your browser and approve the connection. An empty list is normal if you have no Cheso projects yet. If your authorization expires, reconnect Cheso in Antigravity.
 
 ## What you can do
 
